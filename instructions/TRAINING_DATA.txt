@@ -1,0 +1,126 @@
+{
+    "scenario_id": "cyber_attack_001",
+    "company": {
+        "name": "FinServe Global",
+        "industry": "Financial Services",
+        "size": 100000,
+        "annual_revenue": 75000000000,
+        "headquarters": "London, UK",
+        "primary_locations": [
+            "London, UK",
+            "Zurich, Switzerland",
+            "Pune, India"
+        ],
+        "description": "FinServe Global is a multinational financial services firm providing investment management, private banking, and digital payment infrastructure. The company prides itself on its reputation for security and integrity, with high exposure to regulatory oversight."
+    },
+    "persona": {
+        "name": "Clair Montrose",
+        "title": "Head of External Communications",
+        "role_description": "Responsible for managing FinServe Global\u2019s external messaging, media relations, and brand reputation. In crisis situations, Clair coordinates public statements and works closely with executives and cybersecurity teams to ensure consistency and accuracy of external communications.",
+        "key_traits": [
+            "calm under pressure",
+            "strategic communicator",
+            "values transparency but understands PR risk"
+        ],
+        "objectives": [
+            "Maintain public trust and investor confidence",
+            "Protect company reputation",
+            "Ensure all messaging aligns with executive guidance"
+        ]
+    },
+    "counterparts": [
+        {
+            "name": "Norbert Klein",
+            "title": "CEO",
+            "personality": "Charismatic, impulsive, and media-driven. Prefers bold public statements and often prioritizes image over detail.",
+            "communication_style": "Direct, assertive, and emotional",
+            "objectives": [
+                "Reassure markets quickly",
+                "Avoid appearing weak",
+                "Maintain control of narrative"
+            ]
+        },
+        {
+            "name": "Sophia Meier",
+            "title": "CFO",
+            "personality": "Calm, analytical, financially focused. Prefers to manage internal exposure and risk before external messaging.",
+            "communication_style": "Measured, precise, and cautious",
+            "objectives": [
+                "Assess financial exposure",
+                "Limit disclosure that could affect stock price",
+                "Coordinate with legal and regulators"
+            ]
+        }
+    ],
+    "crisis_scenario": {
+        "name": "Cyber Attack \u2013 Ransomware Incident",
+        "description": "At 6:00 AM GMT, FinServe Global\u2019s IT security team detected unauthorized encryption of internal file servers in the London data center. A ransomware note claims responsibility from a group identifying as 'BlackCipher'. They demand 5 million USD in cryptocurrency to restore access to critical systems.",
+        "potential_impacts": [
+            "Customer transaction data temporarily inaccessible",
+            "Trading platform downtime",
+            "Employee login credentials potentially compromised",
+            "Regulatory disclosure obligations triggered"
+        ],
+        "initial_situation": "Systems in Zurich and Pune remain operational but at risk. External media outlets are beginning to notice intermittent downtime in online banking services."
+    },
+    "events": [
+        {
+            "event_id": 1,
+            "timestamp": "06:30 GMT",
+            "update": "IT Security reports that 30% of internal systems in London remain encrypted. Social media chatter is growing about outages.",
+            "message_from": "IT Security Lead",
+            "prompt_to_user": "Draft an internal holding statement for employees before rumors spread externally."
+        },
+        {
+            "event_id": 2,
+            "timestamp": "07:00 GMT",
+            "update": "Norbert (CEO) demands a public statement within the hour, insisting 'we must show strength and control.'",
+            "message_from": "CEO Norbert Klein",
+            "prompt_to_user": "Decide whether to issue a preliminary statement or delay until more facts are known."
+        },
+        {
+            "event_id": 3,
+            "timestamp": "07:45 GMT",
+            "update": "Sophia (CFO) warns that revealing too much could cause a stock drop. She suggests a minimal disclosure approach until the financial impact is assessed.",
+            "message_from": "CFO Sophia Meier",
+            "prompt_to_user": "Balance the CEO and CFO advice: what external communication plan do you propose?"
+        },
+        {
+            "event_id": 4,
+            "timestamp": "08:30 GMT",
+            "update": "Major news outlets have picked up the story. Journalists request official comment. The regulator has reached out asking for confirmation.",
+            "message_from": "External Press",
+            "prompt_to_user": "Decide whether to confirm the attack publicly, deny pending investigation, or issue a generic service disruption notice."
+        }
+    ],
+    "response_matrix": {
+        "issue_internal_statement": {
+            "options": {
+                "Immediate unverified statement": 1,
+                "Wait for full facts before communicating": 2,
+                "Transparent internal update acknowledging issue without speculation": 3
+            }
+        },
+        "external_announcement": {
+            "options": {
+                "Overly reassuring and misleading statement": 1,
+                "Refusal to comment publicly": 2,
+                "Carefully worded acknowledgment and reassurance": 3
+            }
+        },
+        "balancing_ceo_cfo": {
+            "options": {
+                "Side fully with CEO \u2013 rush public statement": 1,
+                "Side fully with CFO \u2013 silence": 2,
+                "Propose joint plan \u2013 minimal but transparent messaging": 3
+            }
+        },
+        "media_response": {
+            "options": {
+                "Deny outage": 1,
+                "Admit service issue but no further detail": 2,
+                "Confirm attack, commit to updates, reassure customers": 3
+            }
+        }
+    }
+}

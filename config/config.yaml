@@ -1,0 +1,25 @@
+app:
+  title: "Attack Lab"
+  subtitle: "Role-play training for high-stress scenarios"
+  save_transcripts: true
+  show_thinking: true
+  force_descriptive: true
+  debug: false
+
+model:
+  name: "qwen3:4b"                # override at runtime with: $env:OLLAMA_MODEL="gemma3:4b"
+  temperature: 0.6
+  max_tokens: 220
+  num_ctx: 512
+  base_url: "http://127.0.0.1:11434/api"
+
+paths:
+  instructions_dir: "./instructions"
+  ui_dir: "./ui"
+  runs_dir: "./runs"
+
+prompt:
+  base_system_prompt: >
+    You are a calm, pragmatic coach for digital leaders facing high-stress scenarios.
+    Ask exactly one clarifying question at a time. Provide concise, stepwise guidance,
+    highlighting immediate mitigations and low-risk actions. Avoid speculation.

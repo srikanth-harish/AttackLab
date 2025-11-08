@@ -1,0 +1,53 @@
+/* styles.css — minimal custom styling for Attack Lab MVP */
+
+/* Layout */
+.block-container { padding-top: 1.25rem; max-width: 1100px; }
+
+/* Role cards */
+.role-card {
+  border: 1px solid rgba(0, 0, 0, .08);
+  border-radius: 14px;
+  padding: 16px;
+  background: #fff;
+  transition: box-shadow .15s ease, transform .05s ease;
+}
+.role-card:hover { box-shadow: 0 6px 20px rgba(0,0,0,.06); transform: translateY(-1px); }
+
+/* Chat bubbles */
+.assistant-bubble {
+  background: #f8fbff;
+  border: 1px solid #e6f0ff;
+  padding: 12px 14px;
+  border-radius: 12px;
+  margin: .25rem 0;
+  line-height: 1.5;
+}
+.user-bubble {
+  background: #fffaf7;
+  border: 1px solid #ffecd9;
+  padding: 12px 14px;
+  border-radius: 12px;
+  margin: .25rem 0;
+  line-height: 1.5;
+}
+
+/* Answers report */
+.report-card {
+  border: 1px solid rgba(0,0,0,.08);
+  border-radius: 12px;
+  padding: 14px;
+  background: #fff;
+  margin: .5rem 0;
+}
+.report-q { font-weight: 700; margin-bottom: .25rem; }
+.report-score { font-weight: 700; }
+.muted { opacity: .8; }
+
+/* Header */
+.hdr { display: flex; align-items: center; gap: 12px; margin-bottom: .5rem; }
+.hdr img { border-radius: 8px; }
+
+/* Buttons full width on role tiles (small screens) */
+@media (max-width: 800px) {
+  button[kind="secondary"] { width: 100%; }
+}
